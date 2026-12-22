@@ -3,7 +3,7 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const HOT = "#ff4d1c";
+  const HOT = "#ff1020";
 
   // Find real contour points in the picture: cells where brightness changes sharply.
   function contour(img, w, h) {
