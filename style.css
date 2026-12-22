@@ -344,3 +344,17 @@ html[lang=fa] .about .lead{line-height:1.45}
   .hero h1{font-size:clamp(90px,12vw,190px)}
   .hero-meta{max-width:96%}
 }
+
+/* Restore the photographic colour palette — keep only the hero portrait monochrome. */
+.block-figure img{
+  filter:saturate(1.12) contrast(1.04) !important;
+}
+.index .subject figure img{
+  filter:saturate(1.16) contrast(1.04) !important;
+}
+.index .subject:hover figure img{
+  filter:saturate(1.28) contrast(1.08) !important;
+}
+.sky img{
+  filter:saturate(1.08) contrast(1.05) !important;
+}
