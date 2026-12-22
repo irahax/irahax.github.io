@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+<defs>
+ <pattern id="scan" width="10" height="8" patternUnits="userSpaceOnUse"><path d="M0 1H10" stroke="#f0eee8" stroke-width="2" opacity=".55"/></pattern>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.7" fill="#f2f0eb" opacity=".7"/></pattern>
+ <clipPath id="left"><path d="M-50 150Q75 105 205 160L385 280Q440 318 470 365L520 430Q540 460 515 486Q486 510 460 480L388 410L430 500Q447 537 416 555Q385 572 366 536L300 433L330 535Q342 573 307 587Q273 599 256 564L190 427L196 531Q201 570 165 575Q130 578 122 540L84 360Q55 288 -50 280Z"/></clipPath>
+ <clipPath id="right"><path d="M1250 120Q1110 100 1005 180L830 300Q780 335 745 385L690 445Q665 473 688 500Q714 526 744 497L824 425L778 520Q760 554 791 575Q821 594 844 558L911 455L880 560Q866 598 900 612Q935 624 955 588L1020 448L1015 552Q1012 588 1047 593Q1083 596 1091 560L1135 370Q1165 300 1250 285Z"/></clipPath>
+</defs>
+<rect width="1200" height="700" fill="#080808"/>
+<path d="M0 75H1200M0 625H1200" stroke="#555" opacity=".5"/>
+<g clip-path="url(#left)"><rect width="600" height="620" fill="#8b8984"/><rect width="600" height="620" fill="url(#scan)"/><rect width="600" height="620" fill="url(#dots)" opacity=".55"/></g>
+<g clip-path="url(#right)"><rect x="600" width="600" height="620" fill="#8b8984"/><rect x="600" width="600" height="620" fill="url(#scan)"/><rect x="600" width="600" height="620" fill="url(#dots)" opacity=".55"/></g>
+<path d="M-50 150Q75 105 205 160L385 280Q440 318 470 365L520 430Q540 460 515 486Q486 510 460 480L388 410L430 500Q447 537 416 555Q385 572 366 536L300 433L330 535Q342 573 307 587Q273 599 256 564L190 427L196 531Q201 570 165 575Q130 578 122 540L84 360Q55 288 -50 280Z" fill="none" stroke="#e9e5dc" stroke-width="3"/>
+<path d="M1250 120Q1110 100 1005 180L830 300Q780 335 745 385L690 445Q665 473 688 500Q714 526 744 497L824 425L778 520Q760 554 791 575Q821 594 844 558L911 455L880 560Q866 598 900 612Q935 624 955 588L1020 448L1015 552Q1012 588 1047 593Q1083 596 1091 560L1135 370Q1165 300 1250 285Z" fill="none" stroke="#e9e5dc" stroke-width="3"/>
+<g font-family="monospace" fill="#e00018" font-size="15" letter-spacing="5"><text x="45" y="45">FIG. 002 / REACH</text><text x="875" y="675">SIGNAL / CONNECTION</text></g>
+<path d="M566 330L600 350L634 330M600 350V392" fill="none" stroke="#e00018" stroke-width="3"/>
+</svg>
