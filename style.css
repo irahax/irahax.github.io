@@ -29,3 +29,5 @@ footer{min-height:100px;padding:22px var(--gutter);border-top:1px solid var(--li
 @media(max-width:900px){.study-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.study-grid{grid-template-columns:1fr;gap:28px}.study-item img{height:clamp(280px,84vw,420px)}.analysis .box em{font-size:8px}}
 @media(prefers-reduced-motion:reduce){.analysis .scan,.analysis .pt{animation:none!important}}
+
+.art-bg{position:absolute;inset:0;background:url(assets/study-02.jpg) center/cover no-repeat;filter:grayscale(1) contrast(1.1)}
