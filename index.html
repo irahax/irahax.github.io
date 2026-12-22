@@ -3,106 +3,169 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="IrahaX — Independent developer exploring systems, software and open source.">
-  <meta property="og:title" content="IrahaX® — Independent Developer">
-  <meta property="og:description" content="Building things that matter. Systems, software and open source.">
-  <title>IrahaX® — Independent Developer</title>
-  <link rel="stylesheet" href="style.css?v=ryoku-type-halftone-20261222">
-  <script src="script.js" defer></script>
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="IrahaX — Independent work across systems, software and open source. Patience is virtue.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IrahaX® — Patience Is Virtue">
+  <meta property="og:description" content="Independent work across systems, software and open source.">
+  <title>IrahaX® — Patience Is Virtue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css?v=irahax-editorial-archive-20261222">
+  <script src="assets.js?v=irahax-editorial-archive-20261222" defer></script>
+  <script src="script.js?v=irahax-editorial-archive-20261222" defer></script>
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <canvas id="living-canvas" aria-hidden="true"></canvas>
-  <div class="cursor cursor--dot" aria-hidden="true"></div>
-  <div class="cursor cursor--ring" aria-hidden="true"></div>
+  <div class="page-grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
   <header class="site-header">
-    <a class="wordmark magnetic" href="#top" aria-label="IrahaX home">IRAHAX<span>®</span></a>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#work">WORK <i>01</i></a>
-      <a href="#about">ABOUT <i>02</i></a>
-      <a href="#contact">CONTACT <i>03</i></a>
+    <a class="brand" href="#top" aria-label="IrahaX home">IRAHAX<span>®</span></a>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#work"><span>01</span> WORK</a>
+      <a href="#archive"><span>02</span> ARCHIVE</a>
+      <a href="#approach"><span>03</span> APPROACH</a>
+      <a href="#contact"><span>04</span> CONTACT</a>
     </nav>
-    <div class="header-meta"><span class="status-pulse"></span> AVAILABLE FOR IDEAS <span class="meta-index">[DE]</span></div>
-    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+    <div class="header-mark"><i></i> INDEPENDENT / OPEN SOURCE</div>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false">
+      <span></span><span></span>
+    </button>
   </header>
 
   <main id="top">
-    <section class="hero section-wrap">
-      <div class="hero-kicker reveal"><span class="eyebrow">INDEPENDENT DEVELOPER</span><span class="eyebrow-line"></span><span class="eyebrow">EST. 2026</span></div>
-      <div class="hero-grid">
+    <section class="hero page-grid">
+      <div class="hero-topline mono"><span>INDEPENDENT DEVELOPER</span><span>FIELD NOTES — 001 / 2026</span></div>
+      <div class="hero-layout">
         <div class="hero-copy">
-          <p class="hero-index reveal">[ 00 — INTRODUCTION ]</p>
-          <h1 class="hero-title" aria-label="Building things that matter">
-            <span class="title-line reveal"><span>BUILDING</span></span>
-            <span class="title-line title-line--offset reveal"><span>THINGS THAT</span></span>
-            <span class="title-line reveal"><span class="outline-text">MATTER<span class="red-dot">.</span></span></span>
-          </h1>
-          <div class="hero-bottom reveal">
-            <p class="hero-description">I explore the space between <span>systems</span>, software and ideas — turning curiosity into things that work.</p>
-            <a class="round-link magnetic" href="#work" aria-label="Explore selected work"><span>↓</span></a>
+          <p class="eyebrow mono"><span class="red-square"></span> A PERSONAL DEVELOPMENT SPACE</p>
+          <h1 class="hero-title">PATIENCE<br><span>IS VIRTUE.</span></h1>
+          <div class="hero-intro">
+            <p class="hero-lead">Good things take time.<br>Great systems take <em>intention.</em></p>
+            <p class="hero-description">IrahaX is an independent space for building, breaking, learning and making ideas real — one deliberate step at a time.</p>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-red" href="#work">EXPLORE THE WORK <span>↘</span></a>
+            <a class="text-link" href="https://github.com/irahax" target="_blank" rel="noreferrer">GITHUB PROFILE ↗</a>
           </div>
         </div>
-        <div class="hero-art reveal" data-parallax>
-          <div class="art-label art-label--top">FIG. 001 <span>— FORM / FUNCTION</span></div>
-          <div class="halftone-orb">
-            <div class="orb-core"></div>
-            <div class="orb-cross orb-cross--one"></div>
-            <div class="orb-cross orb-cross--two"></div>
+
+        <div class="hero-visual" aria-label="ASCII coffee cup artwork">
+          <div class="visual-frame">
+            <div class="frame-top mono"><span>OBJECT STUDY / 001</span><span>ASCII_01</span></div>
+            <img data-art="cup" alt="Monochrome ASCII artwork of a coffee cup, built from characters." fetchpriority="high" decoding="async">
+            <div class="visual-caption">
+              <span class="caption-index mono">FIG. 001</span>
+              <span>NOT MY CUP OF TEA.</span>
+            </div>
           </div>
-          <pre class="ascii-stamp" aria-hidden="true">  ░▒▓█▓▒░
- ▒▓█████▓▒
-▓███<span>+</span>███▓
- ▒▓█████▓▒
-  ░▒▓█▓▒░</pre>
-          <div class="art-label art-label--bottom"><span>RED / BLACK STUDY</span><span>51°30' N / 00°07' W</span></div>
+          <span class="vertical-note mono">CURIOSITY / PATIENCE / PROCESS</span>
+          <span class="hero-cross" aria-hidden="true">+</span>
         </div>
       </div>
-      <div class="hero-marquee" aria-hidden="true"><div class="marquee-track"><span>DESIGNING SYSTEMS ✳ BUILDING SOFTWARE ✳ STAYING CURIOUS ✳ </span><span>DESIGNING SYSTEMS ✳ BUILDING SOFTWARE ✳ STAYING CURIOUS ✳ </span></div></div>
+      <div class="hero-bottomline mono"><span>THINK DEEPLY. BUILD WITH INTENT.</span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
 
-    <section class="work section-wrap" id="work">
-      <div class="section-heading reveal"><p class="section-index">[ 01 — SELECTED WORK ]</p><p class="section-note">A FEW THINGS IN PROGRESS <span>↘</span></p></div>
-      <div class="work-list">
-        <a class="work-item reveal magnetic" href="https://github.com/irahax/INTIUM" target="_blank" rel="noreferrer">
-          <span class="work-number">01</span><span class="work-name">INTIUM</span><span class="work-type">SYSTEMS / RUST</span><span class="work-arrow">↗</span>
+    <div class="ticker" aria-label="Think deeply, build with intent, stay curious">
+      <div class="ticker-track mono">
+        <span>THINK DEEPLY <b>✳</b> BUILD WITH INTENT <b>✳</b> STAY CURIOUS <b>✳</b> PATIENCE IS VIRTUE <b>✳</b></span>
+        <span aria-hidden="true">THINK DEEPLY <b>✳</b> BUILD WITH INTENT <b>✳</b> STAY CURIOUS <b>✳</b> PATIENCE IS VIRTUE <b>✳</b></span>
+      </div>
+    </div>
+
+    <section class="work section-pad" id="work">
+      <div class="section-head reveal">
+        <div><p class="section-number mono">01 / SELECTED WORK</p><h2>MADE TO<br><span>BE BUILT.</span></h2></div>
+        <p class="section-summary">A growing collection of experiments and long-term projects. Different layers, one shared curiosity: understanding how things work.</p>
+      </div>
+
+      <div class="project-list">
+        <a class="project-row reveal" href="https://github.com/irahax/INTIUM" target="_blank" rel="noreferrer">
+          <span class="project-no mono">01</span>
+          <span class="project-main"><strong>INTIUM</strong><small>LOW-LEVEL SYSTEMS / RUST</small></span>
+          <span class="project-description">Exploring the foundations beneath the interface — where systems begin and abstractions end.</span>
+          <span class="project-arrow">↗</span>
         </a>
-        <a class="work-item reveal magnetic" href="https://github.com/irahax/Aqua" target="_blank" rel="noreferrer">
-          <span class="work-number">02</span><span class="work-name">AQUA</span><span class="work-type">SOFTWARE / GO</span><span class="work-arrow">↗</span>
+        <a class="project-row reveal" href="https://github.com/irahax/Aqua" target="_blank" rel="noreferrer">
+          <span class="project-no mono">02</span>
+          <span class="project-main"><strong>AQUA</strong><small>PACKAGE MANAGEMENT / GO</small></span>
+          <span class="project-description">Developer tooling shaped around a simple idea: software should be easier to manage.</span>
+          <span class="project-arrow">↗</span>
         </a>
-        <a class="work-item reveal magnetic" href="https://github.com/irahax/percent-linux" target="_blank" rel="noreferrer">
-          <span class="work-number">03</span><span class="work-name">PERCENT LINUX</span><span class="work-type">OPERATING SYSTEM</span><span class="work-arrow">↗</span>
+        <a class="project-row reveal" href="https://github.com/irahax/percent-linux" target="_blank" rel="noreferrer">
+          <span class="project-no mono">03</span>
+          <span class="project-main"><strong>PERCENT LINUX</strong><small>LINUX DISTRIBUTION / DEBIAN</small></span>
+          <span class="project-description">A personal take on a Linux system — its foundations, tools, desktop and identity.</span>
+          <span class="project-arrow">↗</span>
         </a>
       </div>
-      <div class="work-foot reveal"><span>MORE EXPERIMENTS IN THE WORKSHOP</span><a href="https://github.com/irahax" target="_blank" rel="noreferrer">VIEW GITHUB PROFILE ↗</a></div>
+      <div class="work-footer mono"><span>MORE IDEAS ARE TAKING SHAPE.</span><a href="https://github.com/irahax" target="_blank" rel="noreferrer">BROWSE ALL REPOSITORIES ↗</a></div>
     </section>
 
-    <section class="manifesto section-wrap" id="about">
-      <div class="manifesto-top reveal"><p class="section-index">[ 02 — THE APPROACH ]</p><span class="manifesto-mark">✳</span></div>
-      <div class="manifesto-content">
-        <p class="manifesto-label reveal">NOT HERE TO FOLLOW A TEMPLATE.</p>
-        <h2 class="manifesto-title reveal">CURIOSITY<br>IS A <span class="red-word">TOOL.</span></h2>
-        <div class="manifesto-aside reveal"><p>I like understanding how things work — from the lowest layers of a system to the details people interact with every day.</p><span class="aside-rule"></span><span class="aside-code">THINK / BUILD / REPEAT</span></div>
+    <section class="archive section-pad" id="archive">
+      <div class="archive-heading reveal">
+        <div><p class="section-number mono">02 / VISUAL ARCHIVE</p><h2>IMAGES, NOISE<br><span>&amp; TEXTURE.</span></h2></div>
+        <p class="section-summary">A small collection of visual references: analog imperfections, character-built images, hard contrast and the beauty of repetition.</p>
       </div>
-      <div class="manifesto-bottom"><span>INDEPENDENT BY NATURE</span><span>ALWAYS UNDER CONSTRUCTION <b class="blink">_</b></span></div>
+
+      <div class="archive-grid">
+        <figure class="archive-card archive-hands reveal">
+          <div class="archive-image"><img data-art="hands" alt="Two hands reaching toward one another in monochrome scanline artwork." loading="lazy" decoding="async"></div>
+          <figcaption><span class="mono">ARCHIVE / 002</span><strong>THE DISTANCE BETWEEN.</strong><span class="mono">SIGNAL / CONNECTION</span></figcaption>
+        </figure>
+        <figure class="archive-card archive-figure reveal">
+          <div class="archive-image"><img data-art="figure" alt="Dense monochrome ASCII character art forming an abstract figure." loading="lazy" decoding="async"></div>
+          <figcaption><span class="mono">ARCHIVE / 003</span><strong>LETTERS BECOME FORM.</strong><span class="mono">ASCII / NOISE</span></figcaption>
+        </figure>
+        <figure class="archive-card archive-bridge reveal">
+          <div class="archive-image"><img data-art="bridge" alt="A bridge rendered as a high-contrast black and white halftone photograph." loading="lazy" decoding="async"></div>
+          <figcaption><span class="mono">ARCHIVE / 004</span><strong>STRUCTURE IN REPETITION.</strong><span class="mono">HALFTONE / STRUCTURE</span></figcaption>
+        </figure>
+        <figure class="archive-card archive-mountain reveal">
+          <div class="archive-image"><img data-art="mountain" alt="A red and black-and-white poster showing a mountain inside a postage-stamp frame." loading="lazy" decoding="async"></div>
+          <figcaption><span class="mono">ARCHIVE / 005</span><strong>THE LONG WAY UP.</strong><span class="mono">PATIENCE / PERSPECTIVE</span></figcaption>
+        </figure>
+      </div>
+      <p class="archive-foot mono">A VISUAL LANGUAGE BUILT FROM CONTRAST, NOT DECORATION.</p>
     </section>
 
-    <section class="contact section-wrap" id="contact">
-      <p class="section-index reveal">[ 03 — MAKE CONTACT ]</p>
-      <div class="contact-grid">
-        <h2 class="contact-title reveal">HAVE A<br><span>GOOD IDEA?</span></h2>
-        <div class="contact-side reveal"><p>Good work starts with a good question. Find me around the internet.</p><a class="contact-link magnetic" href="https://github.com/irahax" target="_blank" rel="noreferrer">LET'S CONNECT <span>↗</span></a></div>
+    <section class="approach" id="approach">
+      <div class="approach-inner section-pad">
+        <div class="approach-head reveal">
+          <p class="section-number mono">03 / THE APPROACH</p>
+          <span class="approach-symbol" aria-hidden="true">✳</span>
+        </div>
+        <div class="approach-title reveal">NO SHORTCUTS.<br><span>NO EMPTY NOISE.</span></div>
+        <div class="approach-lower">
+          <p class="approach-copy reveal">The interesting part is rarely just the final result. It is the thinking, the failed attempts, the small details and the patience required to understand what you are making.</p>
+          <div class="principles">
+            <div class="principle reveal"><span class="mono">01</span><strong>UNDERSTAND FIRST.</strong><p>Learn the foundations before reaching for abstractions.</p></div>
+            <div class="principle reveal"><span class="mono">02</span><strong>BUILD WITH PURPOSE.</strong><p>Every detail should have a reason to exist.</p></div>
+            <div class="principle reveal"><span class="mono">03</span><strong>LET IT TAKE TIME.</strong><p>Good work deserves care, iteration and patience.</p></div>
+          </div>
+        </div>
       </div>
-      <div class="contact-stamp" aria-hidden="true">IRX<br>®</div>
+      <div class="approach-bottom mono"><span>THINK / BUILD / REFINE</span><span>REPEAT AS NECESSARY <b>_</b></span></div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <p class="section-number mono reveal">04 / MAKE CONTACT</p>
+      <div class="contact-layout">
+        <h2 class="contact-title reveal">GOOD IDEAS<br>START <span>SOMEWHERE.</span></h2>
+        <div class="contact-copy reveal">
+          <p>Questions, collaboration, thoughtful feedback or just a conversation about software and systems — the door is open.</p>
+          <a class="contact-link" href="https://github.com/irahax" target="_blank" rel="noreferrer"><span>FIND IRAHAX ON GITHUB</span><b>↗</b></a>
+        </div>
+      </div>
+      <div class="contact-statement mono"><span>BUILT SLOWLY. MADE TO LAST.</span><span>IRAHAX® / 2026</span></div>
     </section>
   </main>
 
-  <footer class="site-footer section-wrap">
-    <a class="footer-logo" href="#top">IRAHAX<span>®</span></a>
-    <span class="footer-motto">PATIENCE IS VIRTUE.</span>
-    <span class="footer-copy">© <span id="year">2026</span> IRAHAX — BUILT WITH INTENTION.</span>
-    <a class="back-top" href="#top">BACK TO TOP ↑</a>
+  <footer class="site-footer">
+    <a class="footer-brand" href="#top">IRAHAX<span>®</span></a>
+    <p class="footer-motto">PATIENCE IS VIRTUE.</p>
+    <p class="footer-copy mono">© <span id="year">2026</span> IRAHAX — BUILT WITH INTENTION.</p>
+    <a class="back-top mono" href="#top">BACK TO TOP ↑</a>
   </footer>
 </body>
 </html>
