@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="IrahaX — Independent developer exploring systems, software and open source.">
+  <meta property="og:title" content="IrahaX® — Independent Developer">
+  <meta property="og:description" content="Building things that matter. Systems, software and open source.">
+  <title>IrahaX® — Independent Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <canvas id="living-canvas" aria-hidden="true"></canvas>
+  <div class="cursor cursor--dot" aria-hidden="true"></div>
+  <div class="cursor cursor--ring" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="wordmark magnetic" href="#top" aria-label="IrahaX home">IRAHAX<span>®</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#work">WORK <i>01</i></a>
+      <a href="#about">ABOUT <i>02</i></a>
+      <a href="#contact">CONTACT <i>03</i></a>
+    </nav>
+    <div class="header-meta"><span class="status-pulse"></span> AVAILABLE FOR IDEAS <span class="meta-index">[DE]</span></div>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-kicker reveal"><span class="eyebrow">INDEPENDENT DEVELOPER</span><span class="eyebrow-line"></span><span class="eyebrow">EST. 2026</span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="hero-index reveal">[ 00 — INTRODUCTION ]</p>
+          <h1 class="hero-title" aria-label="Building things that matter">
+            <span class="title-line reveal"><span>BUILDING</span></span>
+            <span class="title-line title-line--offset reveal"><span>THINGS THAT</span></span>
+            <span class="title-line reveal"><span class="outline-text">MATTER<span class="blue-dot">.</span></span></span>
+          </h1>
+          <div class="hero-bottom reveal">
+            <p class="hero-description">I explore the space between <span>systems</span>, software and ideas — turning curiosity into things that work.</p>
+            <a class="round-link magnetic" href="#work" aria-label="Explore selected work"><span>↓</span></a>
+          </div>
+        </div>
+        <div class="hero-art reveal" data-parallax>
+          <div class="art-label art-label--top">FIG. 001 <span>— SIGNAL / NOISE</span></div>
+          <div class="halftone-orb">
+            <div class="orb-core"></div>
+            <div class="orb-cross orb-cross--one"></div>
+            <div class="orb-cross orb-cross--two"></div>
+          </div>
+          <pre class="ascii-stamp" aria-hidden="true">  ░▒▓█▓▒░
+ ▒▓█████▓▒
+▓███<span>+</span>███▓
+ ▒▓█████▓▒
+  ░▒▓█▓▒░</pre>
+          <div class="art-label art-label--bottom"><span>COBALT STUDY</span><span>51°30' N / 00°07' W</span></div>
+        </div>
+      </div>
+      <div class="hero-marquee" aria-hidden="true"><div class="marquee-track"><span>DESIGNING SYSTEMS ✳ BUILDING SOFTWARE ✳ STAYING CURIOUS ✳ </span><span>DESIGNING SYSTEMS ✳ BUILDING SOFTWARE ✳ STAYING CURIOUS ✳ </span></div></div>
+    </section>
+
+    <section class="work section-wrap" id="work">
+      <div class="section-heading reveal"><p class="section-index">[ 01 — SELECTED WORK ]</p><p class="section-note">A FEW THINGS IN PROGRESS <span>↘</span></p></div>
+      <div class="work-list">
+        <a class="work-item reveal magnetic" href="https://github.com/irahax/INTIUM" target="_blank" rel="noreferrer">
+          <span class="work-number">01</span><span class="work-name">INTIUM</span><span class="work-type">SYSTEMS / RUST</span><span class="work-arrow">↗</span>
+        </a>
+        <a class="work-item reveal magnetic" href="https://github.com/irahax/Aqua" target="_blank" rel="noreferrer">
+          <span class="work-number">02</span><span class="work-name">AQUA</span><span class="work-type">SOFTWARE / GO</span><span class="work-arrow">↗</span>
+        </a>
+        <a class="work-item reveal magnetic" href="https://github.com/irahax/percent-linux" target="_blank" rel="noreferrer">
+          <span class="work-number">03</span><span class="work-name">PERCENT LINUX</span><span class="work-type">OPERATING SYSTEM</span><span class="work-arrow">↗</span>
+        </a>
+      </div>
+      <div class="work-foot reveal"><span>MORE EXPERIMENTS IN THE WORKSHOP</span><a href="https://github.com/irahax" target="_blank" rel="noreferrer">VIEW GITHUB PROFILE ↗</a></div>
+    </section>
+
+    <section class="manifesto section-wrap" id="about">
+      <div class="manifesto-top reveal"><p class="section-index">[ 02 — THE APPROACH ]</p><span class="manifesto-mark">✳</span></div>
+      <div class="manifesto-content">
+        <p class="manifesto-label reveal">NOT HERE TO FOLLOW A TEMPLATE.</p>
+        <h2 class="manifesto-title reveal">CURIOSITY<br>IS A <span class="blue-word">TOOL.</span></h2>
+        <div class="manifesto-aside reveal"><p>I like understanding how things work — from the lowest layers of a system to the details people interact with every day.</p><span class="aside-rule"></span><span class="aside-code">THINK / BUILD / REPEAT</span></div>
+      </div>
+      <div class="manifesto-bottom"><span>INDEPENDENT BY NATURE</span><span>ALWAYS UNDER CONSTRUCTION <b class="blink">_</b></span></div>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <p class="section-index reveal">[ 03 — MAKE CONTACT ]</p>
+      <div class="contact-grid">
+        <h2 class="contact-title reveal">HAVE A<br><span>GOOD IDEA?</span></h2>
+        <div class="contact-side reveal"><p>Good work starts with a good question. Find me around the internet.</p><a class="contact-link magnetic" href="https://github.com/irahax" target="_blank" rel="noreferrer">LET'S CONNECT <span>↗</span></a></div>
+      </div>
+      <div class="contact-stamp" aria-hidden="true">IRX<br>®</div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="footer-logo" href="#top">IRAHAX<span>®</span></a>
+    <span class="footer-motto">PATIENCE IS VIRTUE.</span>
+    <span class="footer-copy">© <span id="year">2026</span> IRAHAX — BUILT WITH INTENTION.</span>
+    <a class="back-top" href="#top">BACK TO TOP ↑</a>
+  </footer>
+</body>
+</html>
