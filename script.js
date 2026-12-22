@@ -33,7 +33,7 @@
       const radius = p.size + wave * .75 + influence * 2.1;
       ctx.beginPath();
       ctx.arc(p.x + Math.sin(frame + p.phase) * 2, p.y + Math.cos(frame * .8 + p.phase) * 2, radius, 0, Math.PI * 2);
-      ctx.fillStyle = influence > .05 ? `rgba(49,92,255,${.16 + influence * .48})` : `rgba(225,225,220,${.08 + wave * .12})`;
+      ctx.fillStyle = influence > .05 ? `rgba(240,43,53,${.16 + influence * .48})` : `rgba(225,225,220,${.08 + wave * .12})`;
       ctx.fill();
     }
     requestAnimationFrame(draw);
