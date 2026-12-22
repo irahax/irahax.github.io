@@ -13,3 +13,120 @@ body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .work-item:before{background:var(--red)}
 ::selection{background:var(--red);color:#fff}
 @media(max-width:650px){.hero-title,.manifesto-title,.contact-title{font-weight:900}}
+
+
+/* IRAHAX / REDLINE — structural art direction */
+:root{
+  --bg:#070707;--paper:#f1eee8;--muted:#8d8982;--red:#ed2633;
+  --line:rgba(241,238,232,.19);--display:Impact,"Arial Black",system-ui,sans-serif;
+  --mono:"SFMono-Regular",Consolas,monospace;
+}
+html{background:#070707}
+body{background:#070707;color:var(--paper);font-family:Arial,Helvetica,sans-serif}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.19;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 82%)}
+.noise{opacity:.075}
+.site-header{height:88px;padding:0 5.2vw;border-bottom:1px solid var(--line);background:rgba(7,7,7,.82);backdrop-filter:blur(16px)}
+.wordmark,.footer-logo{font-family:var(--display);font-size:29px;letter-spacing:-.055em}
+.wordmark span,.footer-logo span{color:var(--red)}
+.main-nav{gap:38px}
+.main-nav a,.header-meta,.eyebrow,.hero-index,.art-label,.section-index,.section-note,.work-number,.work-type,.work-foot,.manifesto-label,.manifesto-bottom,.aside-code,.contact-link,.footer-copy,.back-top{font-family:var(--mono);letter-spacing:.07em}
+.main-nav a{font-size:10px}
+.main-nav i{color:var(--red);font-style:normal;margin-left:5px}
+.header-meta{font-size:9px}
+.status-pulse{background:var(--red);box-shadow:0 0 0 5px rgba(237,38,51,.13)}
+.hero{padding-top:45px;min-height:calc(100vh - 88px);display:flex;flex-direction:column;justify-content:center}
+.hero-kicker{display:flex;align-items:center;gap:17px;margin-bottom:26px}
+.eyebrow{font-size:9px;color:#b8b3ab}
+.eyebrow-line{height:1px;background:var(--red);width:clamp(35px,10vw,150px)}
+.hero-grid{grid-template-columns:minmax(0,1.55fr) minmax(270px,.72fr);gap:3vw;min-height:unset;align-items:center}
+.hero-copy{padding:10px 0 32px}
+.hero-index{font-size:9px;color:var(--red);margin-bottom:25px}
+.hero-title{font-family:var(--display);font-size:clamp(90px,13.2vw,205px);line-height:.77;letter-spacing:-.055em;font-weight:900;margin:0 0 42px}
+.title-line{display:block;overflow:visible}
+.title-line--offset{padding-left:7.5vw}
+.title-line>span{display:inline-block}
+.hero-title .outline-text{-webkit-text-stroke:2px var(--paper);color:transparent}
+.hero-title .red-dot{-webkit-text-stroke:0;color:var(--red)}
+.hero-bottom{max-width:570px;display:flex;align-items:flex-end;justify-content:space-between;gap:30px}
+.hero-description{font-size:14px;line-height:1.75;color:#aaa59d;max-width:390px}
+.hero-description span{color:var(--paper);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
+.round-link{width:58px;height:58px;border:1px solid var(--red);background:var(--red);color:#fff;font-size:26px;flex:none}
+.round-link:hover{background:transparent;color:var(--red)}
+.hero-art{min-height:480px;background:#111;overflow:hidden;border:1px solid rgba(255,255,255,.14);position:relative;display:grid;place-items:center}
+.hero-art:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 48%,rgba(237,38,51,.25),transparent 52%),repeating-linear-gradient(135deg,transparent 0 8px,rgba(255,255,255,.025) 9px 10px)}
+.hero-art:after{content:"IRX / 001";position:absolute;right:18px;top:48%;writing-mode:vertical-rl;font:10px var(--mono);letter-spacing:.2em;color:rgba(255,255,255,.38)}
+.halftone-orb{width:min(27vw,330px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,transparent 0 28%,rgba(237,38,51,.12) 29% 42%,transparent 43%),radial-gradient(circle,rgba(237,38,51,.95) 1px,transparent 1.8px);background-size:100% 100%,8px 8px;box-shadow:0 0 90px rgba(237,38,51,.2);animation:orbFloat 7s ease-in-out infinite}
+.orb-core{inset:24%;border:1px solid rgba(237,38,51,.9);background:radial-gradient(circle at 35% 30%,#3a1114,#090909 70%);box-shadow:inset 0 0 40px rgba(237,38,51,.3),0 0 40px rgba(237,38,51,.2)}
+.orb-cross{background:var(--red);opacity:.6}
+.art-label{position:absolute;left:18px;right:18px;font-size:8px;color:#aaa39b;z-index:2}
+.art-label--top{top:18px}.art-label--bottom{bottom:18px;justify-content:space-between}
+.ascii-stamp{z-index:2;color:rgba(255,255,255,.46);font:11px/1.1 var(--mono);position:absolute;left:9%;bottom:18%;transform:rotate(-9deg)}
+.ascii-stamp span{color:var(--red)}
+.hero-marquee{margin-top:42px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0}
+.marquee-track{font:11px var(--mono);letter-spacing:.16em;color:#c5bfb6}
+.marquee-track span{padding-right:30px}
+.marquee-track span: first-letter{color:var(--red)}
+.work{padding-top:150px;padding-bottom:150px}
+.section-heading{align-items:center;margin-bottom:32px}
+.section-index{font-size:10px;color:var(--red)}
+.section-note{font-size:9px;color:var(--muted)}
+.section-note span{color:var(--red)}
+.work-list{border-top:1px solid var(--line)}
+.work-item{min-height:145px;grid-template-columns:8% 1fr 22% 30px;border-bottom:1px solid var(--line);transition:background .35s,padding .35s}
+.work-item:before{width:3px}
+.work-item:hover{background:linear-gradient(90deg,rgba(237,38,51,.12),transparent 75%);padding-left:18px}
+.work-number{font-size:10px;color:var(--red)}
+.work-name{font-family:var(--display);font-size:clamp(48px,7vw,100px);line-height:.9;letter-spacing:-.035em}
+.work-type{font-size:9px;color:var(--muted)}
+.work-arrow{font-size:25px;color:var(--red)}
+.work-foot{font-size:8px;margin-top:22px}
+.work-foot a{color:var(--paper);border-bottom:1px solid var(--red);padding-bottom:5px}
+.manifesto{padding:45px 5.2vw 30px;background:#ed2633;color:#080808;position:relative;overflow:hidden}
+.manifesto:before{content:"";position:absolute;inset:0;opacity:.14;background-image:radial-gradient(#080808 .8px,transparent .8px);background-size:6px 6px;mask-image:linear-gradient(110deg,black,transparent 70%)}
+.manifesto-top,.manifesto-content,.manifesto-bottom{position:relative;z-index:1}
+.manifesto .section-index,.manifesto-label{color:#1a0809}
+.manifesto-mark{font-size:30px}
+.manifesto-content{padding:90px 0 170px}
+.manifesto-title{font-family:var(--display);font-size:clamp(90px,14vw,210px);line-height:.78;letter-spacing:-.065em;color:#080808}
+.manifesto-title .red-word{color:#f1eee8}
+.manifesto-aside{color:#171011;width:250px;right:1%;bottom:42px}
+.manifesto-aside p{font-size:13px;line-height:1.7}
+.aside-rule{background:#171011}
+.aside-code{color:#171011}
+.manifesto-bottom{border-color:rgba(0,0,0,.35);font-size:8px;color:#211011}
+.contact{padding-top:155px;padding-bottom:155px}
+.contact-title{font-family:var(--display);font-size:clamp(90px,13vw,190px);line-height:.8;letter-spacing:-.06em}
+.contact-title span{color:var(--red)}
+.contact-side p{font-size:14px;line-height:1.8}
+.contact-link{border-color:var(--red);font-size:10px}
+.contact-stamp{font-family:var(--display);font-size:54px;color:rgba(237,38,51,.2)}
+.site-footer{min-height:110px}
+.footer-motto{font:10px var(--mono);letter-spacing:.1em;color:var(--red)}
+@media(max-width:850px){
+ .site-header{height:74px}.hero{min-height:auto;padding-top:65px}
+ .hero-grid{grid-template-columns:1fr .65fr;gap:20px}
+ .hero-title{font-size:clamp(72px,12vw,125px)}
+ .hero-art{min-height:340px}.work-item{min-height:115px}
+ .work-name{font-size:clamp(38px,7vw,70px)}
+}
+@media(max-width:650px){
+ .site-header{height:68px}.hero{padding-top:45px}
+ .hero-grid{display:flex;flex-direction:column;align-items:stretch}
+ .hero-title{font-size:clamp(66px,17vw,112px);line-height:.82;margin-bottom:32px}
+ .title-line--offset{padding-left:5vw}
+ .hero-art{min-height:320px;margin-top:35px}
+ .halftone-orb{width:235px}
+ .hero-marquee{margin-top:35px}
+ .work{padding-top:95px;padding-bottom:95px}
+ .work-item{min-height:100px;grid-template-columns:10% 1fr 24px;padding:10px 0}
+ .work-name{font-size:clamp(34px,10vw,56px)}
+ .work-type{display:none}
+ .manifesto{padding:35px 6vw 25px}
+ .manifesto-content{padding:75px 0 235px}
+ .manifesto-title{font-size:clamp(76px,17vw,120px)}
+ .manifesto-aside{width:min(280px,88%);bottom:28px}
+ .contact{padding-top:100px;padding-bottom:100px}
+ .contact-title{font-size:clamp(76px,17vw,120px)}
+ .site-footer{min-height:130px}
+}
+@media(prefers-reduced-motion:reduce){.halftone-orb{animation:none}}
