@@ -1,10 +1,4 @@
 (() => {
-  const assets = window.IRAHAX_ASSETS || {};
-  document.querySelectorAll("[data-art]").forEach((image) => {
-    const key = image.getAttribute("data-art");
-    if (assets[key]) image.src = assets[key];
-  });
-
   const year = document.querySelector("#year");
   if (year) year.textContent = String(new Date().getFullYear());
 
