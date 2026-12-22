@@ -335,3 +335,12 @@ html[lang=fa] .about .lead{line-height:1.45}
   .reveal{clip-path:none}
   .cross{display:none!important}
 }
+
+/* Desktop cover: preserve the asymmetric portrait / masthead split. */
+@media(min-width:820px){
+  .hero-fig{left:auto;width:max(46vw,71.4vh);height:100%}
+  .hero-fig img{object-position:center top}
+  .hero-title{right:auto;width:46vw}
+  .hero h1{font-size:clamp(90px,12vw,190px)}
+  .hero-meta{max-width:96%}
+}
