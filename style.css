@@ -88,3 +88,28 @@ footer b{font-weight:400}
 .about .cta:hover{background:#fff;color:#000}
 footer{border-top:0;color:#fff}
 @media(min-width:800px){.block{grid-template-columns:minmax(0,46%) 1fr}.duo{display:grid;grid-template-columns:minmax(0,46%) minmax(0,1fr)}.sky{min-height:57.5vw}.sky img{position:absolute;inset:0;height:100%;object-fit:cover}}
+
+/* language */
+.lang{background:var(--red);color:#fff;border:0;cursor:pointer;padding:4px 10px;font:800 12px "Vazirmatn",var(--mono)}
+html[lang=fa] [data-fa]{direction:rtl;font-family:"Vazirmatn",Tahoma,sans-serif;letter-spacing:0;text-align:right}
+html[lang=fa] li[data-fa]{text-align:right}
+.specs{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;border:0;counter-reset:none}
+.specs li{border:1px solid var(--red);padding:2px 8px;font-size:9px;counter-increment:none}
+.specs li:before{content:none}
+
+/* motion: title glitch, scan reveal, crosshair */
+.hero h1{position:relative}
+.hero h1:before,.hero h1:after{content:"IRAHA/X";position:absolute;inset:0;pointer-events:none;opacity:0}
+.hero h1:before{color:var(--red);animation:glitch 6s steps(1) infinite}
+.hero h1:after{color:#fff;animation:glitch 6s steps(1) .12s infinite reverse}
+@keyframes glitch{0%,91%,97%,100%{opacity:0;transform:none;clip-path:none}92%{opacity:.9;transform:translateX(-7px);clip-path:inset(12% 0 58% 0)}94%{opacity:.9;transform:translateX(9px);clip-path:inset(62% 0 10% 0)}96%{opacity:.9;transform:translateX(-4px);clip-path:inset(38% 0 36% 0)}}
+.reveal{clip-path:inset(0 0 100% 0)}
+.reveal.on{clip-path:inset(0);transition:clip-path .9s steps(14)}
+.cross{position:fixed;z-index:20;pointer-events:none;inset:0;display:none}
+.cross i,.cross b{position:absolute;background:var(--red);opacity:.55}
+.cross i{left:0;right:0;height:1px;top:var(--y)}
+.cross b{top:0;bottom:0;width:1px;left:var(--x)}
+.cross span{position:absolute;left:calc(var(--x) + 8px);top:calc(var(--y) + 8px);background:#000;color:#fff;padding:1px 6px;font-size:9px;font-weight:400}
+@media(hover:hover) and (pointer:fine){.cross.on{display:block}}
+@media(prefers-reduced-motion:reduce){.reveal{clip-path:none}.cross{display:none!important}}
+html[lang=fa] li[data-fa]:before{margin:0 0 0 18px}

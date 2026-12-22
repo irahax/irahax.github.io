@@ -88,3 +88,45 @@
     img.addEventListener("load", build);
   });
 })();
+
+(() => {
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // FA / EN switch. English lives in the markup, Persian in data-fa.
+  const button = document.querySelector(".lang");
+  const items = [...document.querySelectorAll("[data-fa]")].map(el => [el, el.innerHTML]);
+  const setLang = lang => {
+    document.documentElement.lang = lang;
+    items.forEach(([el, en]) => { el.innerHTML = lang === "fa" ? el.dataset.fa : en; });
+    button.textContent = lang === "fa" ? "EN" : "فا";
+    button.lang = lang === "fa" ? "en" : "fa";
+    button.setAttribute("aria-label", lang === "fa" ? "Switch to English" : "تغییر زبان به فارسی");
+    try { localStorage.setItem("lang", lang); } catch {}
+  };
+  button.addEventListener("click", () => setLang(document.documentElement.lang === "fa" ? "en" : "fa"));
+  try { if (localStorage.getItem("lang") === "fa") setLang("fa"); } catch {}
+
+  if (still) return;
+
+  // Scan-in reveal. The wrapper is observed because a fully clipped element never intersects.
+  document.querySelectorAll(".block img, .subject figure img, .sky img").forEach(el => {
+    el.classList.add("reveal");
+    new IntersectionObserver(([e], o) => {
+      if (e.isIntersecting) { el.classList.add("on"); o.disconnect(); }
+    }).observe(el.closest(".block, .subject, .sky"));
+  });
+
+  const cross = document.createElement("div");
+  cross.className = "cross";
+  cross.setAttribute("aria-hidden", "true");
+  cross.innerHTML = "<i></i><b></b><span></span>";
+  document.body.appendChild(cross);
+  addEventListener("pointermove", e => {
+    if (e.pointerType !== "mouse") return;
+    cross.classList.add("on");
+    cross.style.setProperty("--x", e.clientX + "px");
+    cross.style.setProperty("--y", e.clientY + "px");
+    cross.lastElementChild.textContent = "X " + e.clientX + " · Y " + e.clientY;
+  }, { passive: true });
+  document.documentElement.addEventListener("pointerleave", () => cross.classList.remove("on"));
+})();

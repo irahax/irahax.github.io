@@ -16,9 +16,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Archivo:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=red-20261223">
-<script src="script.js?v=red-20261223" defer></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Vazirmatn:wght@400;800&family=Archivo:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=art-20261223">
+<script src="script.js?v=art-20261223" defer></script>
 </head>
 <body>
 <header class="top">
@@ -27,6 +27,7 @@
     <a href="#index">INDEX</a>
     <a href="#about">ABOUT</a>
     <a href="https://github.com/irahax" target="_blank" rel="noreferrer">GITHUB↗</a>
+    <button class="lang" type="button" lang="fa" aria-label="تغییر زبان به فارسی">فا</button>
   </nav>
 </header>
 <main id="home">
@@ -38,7 +39,7 @@
     <div class="hero-title">
       <h1>IRAHA<b>/</b>X</h1>
       <div class="hero-meta">
-        <p>MAKE IT MATTER.<br>INDEPENDENT SOFTWARE &amp; SYSTEMS</p>
+        <p data-fa="کاری کن که مهم باشد.&lt;br&gt;نرم‌افزار و سیستم‌های مستقل">MAKE IT MATTER.<br>INDEPENDENT SOFTWARE &amp; SYSTEMS</p>
         <p class="count">UNIDENTIFIED<br>TRACKING <span data-count>000</span> PTS</p>
       </div>
     </div>
@@ -46,22 +47,22 @@
 
   <section class="block">
     <img src="assets/block.webp" alt="Black and white Tokyo street with a large red block" loading="lazy" width="1472" height="2084">
-    <div class="block-text"><h2>BUILD<br>THE<br>BLOCK<b>.</b></h2><p>SOMETHING IS TAKING SHAPE.</p></div>
+    <div class="block-text"><h2>BUILD<br>THE<br>BLOCK<b>.</b></h2><p data-fa="چیزی در حال شکل گرفتن است.">SOMETHING IS TAKING SHAPE.</p></div>
   </section>
 
   <section class="index" id="index">
-    <header class="head"><h2>INDEX<b>/</b>WORK</h2><p>03 SUBJECTS · IN PROGRESS</p></header>
+    <header class="head"><h2>INDEX<b>/</b>WORK</h2><p data-fa="۳ پروژه · در حال ساخت">03 SUBJECTS · IN PROGRESS</p></header>
     <a class="subject" href="https://github.com/irahax/INTIUM" target="_blank" rel="noreferrer">
       <figure data-track="card"><img src="assets/orbit.webp" alt="Dithered satellite" loading="lazy" width="1280" height="1790"></figure>
-      <div class="info"><span class="tag">SUBJECT 01 · RUST / LOW-LEVEL</span><h3>INTIUM</h3><p>Exploring the foundations beneath the interface. Understanding systems from the inside out.</p><span class="go">OPEN REPOSITORY ↗</span></div>
+      <div class="info"><span class="tag">SUBJECT 01 · RUST / LOW-LEVEL</span><h3>INTIUM</h3><p data-fa="یک سیستم مستقل راه‌اندازی و مدیریت سرویس برای لینوکس، نوشته‌شده با Rust. آزمایشی است و هنوز برای اجرا به‌عنوان PID 1 آماده نیست.">An independent Linux init and service-management project in Rust. Experimental: not ready to run as PID 1.</p><ul class="specs"><li>RUST</li><li>LINUX</li><li>EARLY DEV</li></ul><span class="go" data-fa="دیدن مخزن ↗">OPEN REPOSITORY ↗</span></div>
     </a>
     <a class="subject" href="https://github.com/irahax/Aqua" target="_blank" rel="noreferrer">
       <figure data-track="card"><img src="assets/subject.webp" alt="Silhouette with tracking points" loading="lazy" width="1472" height="2208"></figure>
-      <div class="info"><span class="tag">SUBJECT 02 · GO / PACKAGES</span><h3>AQUA</h3><p>Developer tooling shaped around a simple idea: software should be easier to manage.</p><span class="go">OPEN REPOSITORY ↗</span></div>
+      <div class="info"><span class="tag">SUBJECT 02 · GO / PACKAGES</span><h3>AQUA</h3><p data-fa="ظاهری دوستانه‌تر برای APT در توزیع‌های خانواده‌ی دبیان. جای APT را نمی‌گیرد و پایگاه بسته‌ی دوم نمی‌سازد.">A friendlier command line for APT on Debian-family systems. It does not replace APT or add a second package database.</p><ul class="specs"><li>GO</li><li>APT / DPKG</li><li>6 THEMES</li></ul><span class="go" data-fa="دیدن مخزن ↗">OPEN REPOSITORY ↗</span></div>
     </a>
     <a class="subject" href="https://github.com/irahax/percent-linux" target="_blank" rel="noreferrer">
       <figure data-track="card"><img src="assets/pylon.webp" alt="Power pylon with red detection boxes" loading="lazy" width="1472" height="1962"></figure>
-      <div class="info"><span class="tag">SUBJECT 03 · DEBIAN / LINUX</span><h3>PERCENT LINUX</h3><p>A personal Linux distribution — its foundations, tools, desktop experience and identity.</p><span class="go">OPEN REPOSITORY ↗</span></div>
+      <div class="info"><span class="tag">SUBJECT 03 · DEBIAN / LINUX</span><h3>PERCENT LINUX</h3><p data-fa="یک توزیع شخصی لینوکس بر پایه‌ی دبیان با دسکتاپ Wayland و پوسته‌ی اختصاصی. در مرحله‌ی پیش‌آلفا.">A Debian-based distribution with a Wayland-first desktop and a custom shell.</p><ul class="specs"><li>DEBIAN</li><li>QUICKSHELL / QML</li><li>PRE-ALPHA</li></ul><span class="go" data-fa="دیدن مخزن ↗">OPEN REPOSITORY ↗</span></div>
     </a>
   </section>
 
@@ -72,11 +73,11 @@
   </section>
 
   <section class="about" id="about">
-    <header class="head"><h2>PATIENCE<b>/</b><br>IS VIRTUE</h2><p>ABOUT IRAHAX</p></header>
-    <p class="lead">I’m interested in what happens beneath the surface.</p>
-    <p>From a small program to a complete operating system, every project is an opportunity to understand something better. Good work takes time: learn the foundations, respect the details, iterate, keep moving.</p>
-    <ol><li>LEARN THE WHY</li><li>BUILD THE THING</li><li>MAKE IT BETTER</li></ol>
-    <a class="cta" href="https://github.com/irahax" target="_blank" rel="noreferrer">GET IN TOUCH ↗</a>
+    <header class="head"><h2>PATIENCE<b>/</b><br>IS VIRTUE</h2><p data-fa="درباره‌ی IRAHAX">ABOUT IRAHAX</p></header>
+    <p class="lead" data-fa="برایم مهم است زیر سطح چه می‌گذرد.">I’m interested in what happens beneath the surface.</p>
+    <p data-fa="از یک برنامه‌ی کوچک تا یک سیستم‌عامل کامل، هر پروژه فرصتی است برای بهتر فهمیدن. کار خوب زمان می‌برد: پایه‌ها را یاد بگیر، به جزئیات احترام بگذار، تکرار کن و ادامه بده.">From a small program to a complete operating system, every project is an opportunity to understand something better. Good work takes time: learn the foundations, respect the details, iterate, keep moving.</p>
+    <ol><li data-fa="چرایش را یاد بگیر">LEARN THE WHY</li><li data-fa="بسازش">BUILD THE THING</li><li data-fa="بهترش کن">MAKE IT BETTER</li></ol>
+    <a class="cta" href="https://github.com/irahax" target="_blank" rel="noreferrer" data-fa="در تماس باش ↗">GET IN TOUCH ↗</a>
   </section>
   </div>
 </main>
