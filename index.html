@@ -3,17 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090909">
+<meta name="theme-color" content="#000000">
 <meta name="description" content="IrahaX — Independent software, systems and open-source experiments. PATIENCE IS VIRTUE.">
 <meta property="og:title" content="IrahaX® — Patience Is Virtue">
 <meta property="og:description" content="Independent software, systems and open-source experiments.">
 <title>IrahaX® — Patience Is Virtue</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=bg-20261223">
-<script src="script.js?v=bg-20261223" defer></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=dither-20261223">
+<script src="script.js?v=dither-20261223" defer></script>
 </head>
 <body>
 <div class="progress" aria-hidden="true"></div>
@@ -23,15 +22,17 @@
   <button class="menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
   <nav id="navigation">
     <a href="#projects">PROJECTS <small>01</small></a>
-    <a href="#study">STUDY <small>02</small></a><a href="#manifesto">MANIFESTO <small>03</small></a>
-    <a href="#about">ABOUT <small>04</small></a>
-    <a href="#contact">CONTACT <small>05</small></a>
+    <a href="#manifesto">MANIFESTO <small>02</small></a>
+    <a href="#about">ABOUT <small>03</small></a>
+    <a href="#contact">CONTACT <small>04</small></a>
   </nav>
 </header>
 <main id="home">
   <section class="hero">
-    <div class="hero-kicker"><span>PERSONAL WORKSPACE</span><span>EST. 2026 — DIGITAL / INDEPENDENT</span></div>
-    <div class="hero-main">
+    <div class="hero-bg" role="img" aria-label="Dithered monochrome portrait study"></div>
+    <div class="analysis" aria-hidden="true"><span class="scan"></span><span class="rec">● ANALYSIS · 162 PTS</span></div>
+    <div class="hero-content">
+      <div class="hero-kicker"><span>PERSONAL WORKSPACE</span><span>EST. 2026 — DIGITAL / INDEPENDENT</span></div>
       <div class="hero-copy">
         <p class="overline"><b></b> THINKING THROUGH BUILDING</p>
         <h1>MAKE<br>IT <em>MATTER.</em></h1>
@@ -39,45 +40,30 @@
         <p class="hero-text">IrahaX is a home for experiments in software, operating systems and the machinery behind the screen. A place to learn deeply, build deliberately and share the process.</p>
         <div class="hero-cta"><a class="primary-link" href="#projects">EXPLORE PROJECTS <span>↘</span></a><a class="secondary-link" href="https://github.com/irahax" target="_blank" rel="noreferrer">GITHUB ↗</a></div>
       </div>
-      <div class="hero-art">
-        <div class="art-label"><span>FORM STUDY / 001</span><span>IRX—26</span></div>
-        <div class="art-image"><div class="art-bg" role="img" aria-label="Dithered monochrome portrait study"></div><div class="analysis" aria-hidden="true"><span class="scan"></span><span class="rec">● ANALYSIS · 162 PTS</span></div><span class="art-stamp">IDEAS<br>IN<br>PROGRESS</span></div>
-        <div class="art-caption"><span>STRUCTURE / CONTRAST / INTENT</span><span>01 — 04</span></div>
-      </div>
+      <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><span>↓</span><span>BUILT WITH PATIENCE.</span></div>
     </div>
-    <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><span>↓</span><span>BUILT WITH PATIENCE.</span></div>
   </section>
   <div class="marquee" aria-label="Patience is virtue"><div>PATIENCE IS VIRTUE <b>✳</b> THINK DEEPLY <b>✳</b> BUILD WITH INTENT <b>✳</b> STAY CURIOUS <b>✳</b> PATIENCE IS VIRTUE <b>✳</b> THINK DEEPLY <b>✳</b> BUILD WITH INTENT <b>✳</b></div></div>
   <section class="projects section" id="projects">
     <div class="section-top"><div><p class="eyebrow">01 / SELECTED PROJECTS</p><h2>WORK IN<br><span>PROGRESS.</span></h2></div><p class="section-note">A few ongoing explorations across the stack — from the foundations of a system to the tools we use every day.</p></div>
     <div class="project-list">
       <a class="project" href="https://github.com/irahax/INTIUM" target="_blank" rel="noreferrer">
-        <div class="project-visual"><img src="https://images.unsplash.com/photo-1729595822793-8253e3d44f15?auto=format&fit=crop&w=900&q=68&fm=webp" alt="Monochrome architectural bridge" loading="lazy" width="900" height="700"><span>01 / SYSTEMS</span><b>↗</b></div>
+        <div class="project-visual"><img src="assets/study-01.jpg" alt="Dithered monochrome satellite over a halftone surface" loading="lazy" width="640" height="895"><span>01 / SYSTEMS</span><b>↗</b></div>
         <div class="project-info"><div class="project-heading"><h3>INTIUM</h3><span>RUST / LOW-LEVEL</span></div><p>Exploring the foundations beneath the interface. Understanding systems from the inside out.</p><span class="project-action">VIEW REPOSITORY ↗</span></div>
       </a>
       <a class="project" href="https://github.com/irahax/Aqua" target="_blank" rel="noreferrer">
-        <div class="project-visual"><img src="https://images.unsplash.com/photo-1770892142008-b48dc2eeb360?auto=format&fit=crop&w=900&q=68&fm=webp" alt="Dramatic monochrome study" loading="lazy" width="900" height="700"><span>02 / TOOLING</span><b>↗</b></div>
+        <div class="project-visual"><img src="assets/study-03.jpg" alt="Silhouette of a figure seen from behind with tracking points" loading="lazy" width="736" height="1104"><span>02 / TOOLING</span><b>↗</b></div>
         <div class="project-info"><div class="project-heading"><h3>AQUA</h3><span>GO / PACKAGES</span></div><p>Developer tooling shaped around a simple idea: software should be easier to manage.</p><span class="project-action">VIEW REPOSITORY ↗</span></div>
       </a>
       <a class="project" href="https://github.com/irahax/percent-linux" target="_blank" rel="noreferrer">
-        <div class="project-visual"><img src="https://images.unsplash.com/photo-1752882227051-1aa384ecb30d?auto=format&fit=crop&w=900&q=68&fm=webp" alt="Monochrome portrait and shadow" loading="lazy" width="900" height="700"><span>03 / OPERATING SYSTEM</span><b>↗</b></div>
+        <div class="project-visual"><img src="assets/study-04.jpg" alt="Electricity pylon with red detection boxes" loading="lazy" width="736" height="981"><span>03 / OPERATING SYSTEM</span><b>↗</b></div>
         <div class="project-info"><div class="project-heading"><h3>PERCENT LINUX</h3><span>DEBIAN / LINUX</span></div><p>A personal Linux distribution — its foundations, tools, desktop experience and identity.</p><span class="project-action">VIEW REPOSITORY ↗</span></div>
       </a>
     </div>
     <div class="all-projects"><span>MORE EXPERIMENTS ARE TAKING SHAPE.</span><a href="https://github.com/irahax?tab=repositories" target="_blank" rel="noreferrer">ALL REPOSITORIES ↗</a></div>
   </section>
-  <section class="study section" id="study">
-    <div class="section-top"><div><p class="eyebrow">02 / FIELD STUDIES</p><h2>SEEN<br><span>THROUGH DATA.</span></h2></div><p class="section-note">Four studies in dithering, tracking and structure: the same question asked of different surfaces.</p></div>
-    <div class="study-grid">
-      <figure class="study-item"><img src="assets/study-01.jpg" alt="Dithered monochrome satellite over a halftone surface" loading="lazy" width="640" height="895"><figcaption><span>S.01</span>ORBIT / HALFTONE</figcaption></figure>
-      <figure class="study-item"><img src="assets/study-02.jpg" alt="Dithered monochrome portrait split by vertical bands" loading="lazy" width="736" height="1030"><figcaption><span>S.02</span>FACE / THRESHOLD</figcaption></figure>
-      <figure class="study-item"><img src="assets/study-03.jpg" alt="Silhouette of a figure seen from behind with tracking points" loading="lazy" width="736" height="1104"><figcaption><span>S.03</span>HORS / CHAMP</figcaption></figure>
-      <figure class="study-item"><img src="assets/study-04.jpg" alt="Electricity pylon with red detection boxes" loading="lazy" width="736" height="981"><figcaption><span>S.04</span>PYLON / DETECTION</figcaption></figure>
-    </div>
-  </section>
   <section class="manifesto" id="manifesto">
-    <img src="https://images.unsplash.com/photo-1773569576077-f76da1c580cd?auto=format&fit=crop&w=1600&q=70&fm=webp" alt="Atmospheric forest landscape" loading="lazy" width="1600" height="900">
-    <div class="manifesto-overlay"></div>
+    <div class="manifesto-bg" aria-hidden="true"></div>
     <div class="manifesto-content"><p class="eyebrow">02 / THE PRINCIPLE</p><h2>PATIENCE<br>IS <em>VIRTUE.</em></h2><div class="manifesto-foot"><p>Good work takes time. Learn the foundations, respect the details, make mistakes, iterate, and keep moving. The process is part of the result.</p><span>NO SHORTCUTS. JUST PROGRESS.</span></div></div>
   </section>
   <section class="about section" id="about">
