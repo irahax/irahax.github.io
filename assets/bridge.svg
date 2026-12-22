@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100">
+<defs>
+ <pattern id="sky" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#101010" opacity=".85"/></pattern>
+ <pattern id="stone" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#f0eee8"/></pattern>
+</defs>
+<rect width="800" height="1100" fill="#e9e6de"/>
+<rect width="800" height="730" fill="url(#sky)"/>
+<path d="M-40 520Q180 470 390 460Q610 450 840 360" fill="none" stroke="#111" stroke-width="28"/>
+<path d="M-40 520Q180 470 390 460Q610 450 840 360" fill="none" stroke="#f0eee8" stroke-width="4" stroke-dasharray="3 8"/>
+<path d="M465 455L465 880L565 880L565 430" fill="#111"/>
+<path d="M465 455L465 880L565 880L565 430" fill="url(#stone)" opacity=".9"/>
+<path d="M495 495L535 535L495 575L535 615L495 655L535 695L495 735L535 775" fill="none" stroke="#e9e6de" stroke-width="15"/>
+<path d="M-30 850Q190 780 390 860Q620 940 840 850V1100H-30Z" fill="#111"/>
+<path d="M-30 850Q190 780 390 860Q620 940 840 850V1100H-30Z" fill="url(#stone)" opacity=".55"/>
+<path d="M0 890H800M0 950H800M0 1010H800" stroke="#e00018" stroke-width="2" opacity=".6"/>
+<g fill="#e00018" font-family="monospace" font-size="16" letter-spacing="4"><text x="45" y="65">PLATE / 004</text><text x="45" y="1060">STRUCTURE IN REPETITION</text></g>
+</svg>
