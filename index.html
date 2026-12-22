@@ -10,68 +10,58 @@
 <title>IrahaX® — Patience Is Virtue</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=dither-20261223">
-<script src="script.js?v=dither-20261223" defer></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Archivo:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=track-20261223">
+<script src="script.js?v=track-20261223" defer></script>
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
-<header class="topbar">
-  <a class="wordmark" href="#home">IRAHAX<span>®</span></a>
-  <span class="availability"><i></i> INDEPENDENT / OPEN SOURCE</span>
-  <button class="menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
-  <nav id="navigation">
-    <a href="#projects">PROJECTS <small>01</small></a>
-    <a href="#manifesto">MANIFESTO <small>02</small></a>
-    <a href="#about">ABOUT <small>03</small></a>
-    <a href="#contact">CONTACT <small>04</small></a>
+<header class="top">
+  <a class="mark" href="#home">IRAHAX<span>®</span></a>
+  <nav aria-label="Main">
+    <a href="#index">INDEX</a>
+    <a href="#about">ABOUT</a>
+    <a href="https://github.com/irahax" target="_blank" rel="noreferrer">GITHUB↗</a>
   </nav>
 </header>
 <main id="home">
   <section class="hero">
-    <div class="hero-bg" role="img" aria-label="Dithered monochrome portrait study"></div>
-    <div class="analysis" aria-hidden="true"><span class="scan"></span><span class="rec">● ANALYSIS · 162 PTS</span></div>
-    <div class="hero-content">
-      <div class="hero-kicker"><span>PERSONAL WORKSPACE</span><span>EST. 2026 — DIGITAL / INDEPENDENT</span></div>
-      <div class="hero-copy">
-        <p class="overline"><b></b> THINKING THROUGH BUILDING</p>
-        <h1>MAKE<br>IT <em>MATTER.</em></h1>
-        <p class="hero-intro">Curiosity is the starting point.<br><strong>Building is how ideas become real.</strong></p>
-        <p class="hero-text">IrahaX is a home for experiments in software, operating systems and the machinery behind the screen. A place to learn deeply, build deliberately and share the process.</p>
-        <div class="hero-cta"><a class="primary-link" href="#projects">EXPLORE PROJECTS <span>↘</span></a><a class="secondary-link" href="https://github.com/irahax" target="_blank" rel="noreferrer">GITHUB ↗</a></div>
+    <figure class="hero-fig" data-track="hero">
+      <img src="assets/hero.jpg" alt="Dithered monochrome portrait" width="736" height="1030" fetchpriority="high">
+    </figure>
+    <p class="rec"><i></i>REC · SUBJECT 00 · IRAHAX</p>
+    <div class="hero-title">
+      <h1>IRAHA<b>/</b>X</h1>
+      <div class="hero-meta">
+        <p>MAKE IT MATTER.<br>INDEPENDENT SOFTWARE &amp; SYSTEMS</p>
+        <p class="count">UNIDENTIFIED<br>TRACKING <span data-count>000</span> PTS</p>
       </div>
-      <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><span>↓</span><span>BUILT WITH PATIENCE.</span></div>
     </div>
   </section>
-  <div class="marquee" aria-label="Patience is virtue"><div>PATIENCE IS VIRTUE <b>✳</b> THINK DEEPLY <b>✳</b> BUILD WITH INTENT <b>✳</b> STAY CURIOUS <b>✳</b> PATIENCE IS VIRTUE <b>✳</b> THINK DEEPLY <b>✳</b> BUILD WITH INTENT <b>✳</b></div></div>
-  <section class="projects section" id="projects">
-    <div class="section-top"><div><p class="eyebrow">01 / SELECTED PROJECTS</p><h2>WORK IN<br><span>PROGRESS.</span></h2></div><p class="section-note">A few ongoing explorations across the stack — from the foundations of a system to the tools we use every day.</p></div>
-    <div class="project-list">
-      <a class="project" href="https://github.com/irahax/INTIUM" target="_blank" rel="noreferrer">
-        <div class="project-visual"><img src="assets/study-01.jpg" alt="Dithered monochrome satellite over a halftone surface" loading="lazy" width="640" height="895"><span>01 / SYSTEMS</span><b>↗</b></div>
-        <div class="project-info"><div class="project-heading"><h3>INTIUM</h3><span>RUST / LOW-LEVEL</span></div><p>Exploring the foundations beneath the interface. Understanding systems from the inside out.</p><span class="project-action">VIEW REPOSITORY ↗</span></div>
-      </a>
-      <a class="project" href="https://github.com/irahax/Aqua" target="_blank" rel="noreferrer">
-        <div class="project-visual"><img src="assets/study-03.jpg" alt="Silhouette of a figure seen from behind with tracking points" loading="lazy" width="736" height="1104"><span>02 / TOOLING</span><b>↗</b></div>
-        <div class="project-info"><div class="project-heading"><h3>AQUA</h3><span>GO / PACKAGES</span></div><p>Developer tooling shaped around a simple idea: software should be easier to manage.</p><span class="project-action">VIEW REPOSITORY ↗</span></div>
-      </a>
-      <a class="project" href="https://github.com/irahax/percent-linux" target="_blank" rel="noreferrer">
-        <div class="project-visual"><img src="assets/study-04.jpg" alt="Electricity pylon with red detection boxes" loading="lazy" width="736" height="981"><span>03 / OPERATING SYSTEM</span><b>↗</b></div>
-        <div class="project-info"><div class="project-heading"><h3>PERCENT LINUX</h3><span>DEBIAN / LINUX</span></div><p>A personal Linux distribution — its foundations, tools, desktop experience and identity.</p><span class="project-action">VIEW REPOSITORY ↗</span></div>
-      </a>
-    </div>
-    <div class="all-projects"><span>MORE EXPERIMENTS ARE TAKING SHAPE.</span><a href="https://github.com/irahax?tab=repositories" target="_blank" rel="noreferrer">ALL REPOSITORIES ↗</a></div>
+
+  <section class="index" id="index">
+    <header class="head"><h2>INDEX<b>/</b>WORK</h2><p>03 SUBJECTS · IN PROGRESS</p></header>
+    <a class="subject" href="https://github.com/irahax/INTIUM" target="_blank" rel="noreferrer">
+      <figure data-track="card"><img src="assets/orbit.png" alt="Dithered satellite" loading="lazy" width="640" height="896"></figure>
+      <div class="info"><span class="tag">SUBJECT 01 · RUST / LOW-LEVEL</span><h3>INTIUM</h3><p>Exploring the foundations beneath the interface. Understanding systems from the inside out.</p><span class="go">OPEN REPOSITORY ↗</span></div>
+    </a>
+    <a class="subject" href="https://github.com/irahax/Aqua" target="_blank" rel="noreferrer">
+      <figure data-track="card"><img src="assets/subject.png" alt="Dithered silhouette with tracking points" loading="lazy" width="736" height="1104"></figure>
+      <div class="info"><span class="tag">SUBJECT 02 · GO / PACKAGES</span><h3>AQUA</h3><p>Developer tooling shaped around a simple idea: software should be easier to manage.</p><span class="go">OPEN REPOSITORY ↗</span></div>
+    </a>
+    <a class="subject" href="https://github.com/irahax/percent-linux" target="_blank" rel="noreferrer">
+      <figure data-track="card"><img src="assets/pylon.png" alt="Dithered power pylon with detection boxes" loading="lazy" width="736" height="980"></figure>
+      <div class="info"><span class="tag">SUBJECT 03 · DEBIAN / LINUX</span><h3>PERCENT LINUX</h3><p>A personal Linux distribution — its foundations, tools, desktop experience and identity.</p><span class="go">OPEN REPOSITORY ↗</span></div>
+    </a>
   </section>
-  <section class="manifesto" id="manifesto">
-    <div class="manifesto-bg" aria-hidden="true"></div>
-    <div class="manifesto-content"><p class="eyebrow">02 / THE PRINCIPLE</p><h2>PATIENCE<br>IS <em>VIRTUE.</em></h2><div class="manifesto-foot"><p>Good work takes time. Learn the foundations, respect the details, make mistakes, iterate, and keep moving. The process is part of the result.</p><span>NO SHORTCUTS. JUST PROGRESS.</span></div></div>
+
+  <section class="about" id="about">
+    <header class="head"><h2>PATIENCE<b>/</b><br>IS VIRTUE</h2><p>ABOUT IRAHAX</p></header>
+    <p class="lead">I’m interested in what happens beneath the surface.</p>
+    <p>From a small program to a complete operating system, every project is an opportunity to understand something better. Good work takes time: learn the foundations, respect the details, iterate, keep moving.</p>
+    <ol><li>LEARN THE WHY</li><li>BUILD THE THING</li><li>MAKE IT BETTER</li></ol>
+    <a class="cta" href="https://github.com/irahax" target="_blank" rel="noreferrer">GET IN TOUCH ↗</a>
   </section>
-  <section class="about section" id="about">
-    <div class="about-heading"><p class="eyebrow">03 / ABOUT IRAHAX</p><h2>BUILT ON<br><span>CURIOSITY.</span></h2></div>
-    <div class="about-body"><p class="about-large">I’m interested in what happens beneath the surface.</p><p>From a small program to a complete operating system, every project is an opportunity to understand something better. I use this space to document the work, share experiments and keep learning in public.</p><div class="about-values"><div><span>01</span><b>LEARN THE WHY.</b></div><div><span>02</span><b>BUILD THE THING.</b></div><div><span>03</span><b>MAKE IT BETTER.</b></div></div><a class="about-github" href="https://github.com/irahax" target="_blank" rel="noreferrer">FOLLOW THE WORK ON GITHUB ↗</a></div>
-  </section>
-  <section class="contact" id="contact"><p class="eyebrow">04 / OPEN CHANNEL</p><div class="contact-row"><h2>HAVE AN<br><em>IDEA?</em></h2><div><p>Open-source collaboration, thoughtful feedback or a conversation about software and systems. Start here.</p><a href="https://github.com/irahax" target="_blank" rel="noreferrer">GET IN TOUCH ↗</a></div></div><div class="contact-bottom"><span>THINK DEEPLY. BUILD WITH INTENT.</span><span>IRAHAX® / 2026</span></div></section>
 </main>
-<footer><a class="wordmark" href="#home">IRAHAX<span>®</span></a><p>PATIENCE IS VIRTUE.</p><span>© <b id="year">2026</b> IRAHAX — ALL THOUGHTS IN PROGRESS.</span><a href="#home">BACK TO TOP ↑</a></footer>
+<footer><span>IRAHAX® <b id="year">2026</b></span><span>END OF FEED</span><a href="#home">TOP ↑</a></footer>
 </body>
 </html>

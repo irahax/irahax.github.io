@@ -4,19 +4,19 @@ A self-contained editorial portfolio built with plain HTML, CSS and JavaScript.
 
 ## Design
 
-- Halftone-inspired dot field and ASCII details
-- Ink black, warm off-white and cobalt blue
-- Living canvas background
-- Interactive pointer, magnetic links and scroll reveals
-- Responsive navigation and reduced-motion support
+- 1-bit ordered dithering, black and off-white
+- Signal-orange tracking points computed from the picture contours
+- Poster-style typography with monospace metadata
+- Responsive layout and reduced-motion support
 
 ## Files
 
 - `index.html` — page structure and metadata
-- `style.css` — layout, visual system and motion
-- `script.js` — canvas animation and interactions
+- `style.css` — layout and visual system
+- `script.js` — contour tracking overlay
+- `assets/` — images
 
-No framework, package manager, build step, external image service or third-party JavaScript is required. The site uses system font fallbacks so its core design is served from this repository.
+No framework, package manager, build step or third-party JavaScript is required. Fonts load from Google Fonts with system fallbacks.
 
 ## Enable GitHub Pages
 
